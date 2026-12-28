@@ -128,3 +128,7 @@ python -m marx_lexicon export-glossary --profile demo-de-en --format csv --outpu
 每次完成更改后都必须提交并推送到远端，具体流程见[本地开发文档](docs/development.md)。
 
 详见[架构方案](docs/architecture.md)、[数据模型与编辑约定](docs/data-model.md)、[AI 翻译参考](docs/ai-translation.md)和[示例说明](examples/README.md)。模型 2 直接重建数据库，不提供旧数据库或旧模型兼容层；从旧工作区更新后重新运行 `build`。归组不改变底层语义、翻译候选或学术审阅状态。
+
+## 许可证
+
+本项目采用 [GNU 通用公共许可证第 3 版](LICENSE)（GPL-3.0-only）。第三方材料及所引文献保留各自的版权和许可声明。

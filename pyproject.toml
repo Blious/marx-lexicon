@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "marx-lexicon"
 version = "0.4.0"
 description = "以原文证据为基础的多语马克思术语库"
+license = "GPL-3.0-only"
 requires-python = ">=3.11"
 dependencies = ["pydantic>=2.12,<3", "PyYAML>=6,<7"]
 
