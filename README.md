@@ -131,4 +131,4 @@ python -m marx_lexicon export-glossary --profile demo-de-en --format csv --outpu
 
 ## 许可证
 
-本项目采用 [GNU 通用公共许可证第 3 版](LICENSE)（GPL-3.0-only）。第三方材料及所引文献保留各自的版权和许可声明。
+本项目采用 [GNU 通用公共许可证第 3 版](LICENSE)或任何后续版本（GPL-3.0-or-later）。第三方材料及所引文献保留各自的版权和许可声明。
